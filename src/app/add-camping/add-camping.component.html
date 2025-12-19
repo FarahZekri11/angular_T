@@ -1,0 +1,45 @@
+<form [formGroup]="formCamp" (ngSubmit)="save()">
+  <label>Description</label>
+  <input type="text" class="form-control" placeholder="enter description" formControlName="desc">
+  <div *ngIf="formCamp.controls['desc'].touched && formCamp.controls['desc'].invalid" class="alert alert-danger">
+    <p *ngIf="formCamp.controls['desc'].hasError('minlength')">Description minlength 10 caractères</p>
+    <p *ngIf="formCamp.controls['desc'].hasError('required')">Description obligatoire</p>
+  </div>
+
+  <label>Nombre de places</label>
+  <input type="number" class="form-control" placeholder="enter nbPlace" formControlName="nbPlace">
+  <div *ngIf="formCamp.controls['nbPlace'].touched && formCamp.controls['nbPlace'].invalid" class="alert alert-danger">
+    <p>Nombre de places obligatoire</p>
+  </div>
+
+  <label>Date début</label>
+  <input type="date" class="form-control" formControlName="dateDebut">
+
+  <label>Date fin</label>
+  <input type="date" class="form-control" formControlName="dateFin">
+
+  <label>
+    <input type="checkbox" formControlName="etat"> Actif
+  </label>
+
+  <button type="submit" class="btn btn-primary mt-3" [disabled]="formCamp.invalid">Save</button>
+
+  <!--
+  <div *ngIf="formCamp.controls['desc'].invalid && formCamp.controls['desc'].touched" class="alert alert-danger">
+    <p *ngIf="formCamp.controls['desc'].hasError('minlength')"> Description minlength 10 caracteres </p>
+    <p *ngIf="formCamp.controls['desc'].hasError('required')"> Description required</p>
+  </div>
+
+  <label>price</label>
+  <input type="text" class="form-control" placeholder="enter price" formControlName="price">
+
+  <label>Like</label>
+  <input type="text" class="form-control" placeholder="enter like" formControlName="like">
+
+  <label>Quantity</label>
+  <input type="text" class="form-control" placeholder="enter quantity" formControlName="quantity">
+
+  <input type="submit" class="btn btn-primary mt-3" value="save"
+         [disabled]="formCamp.invalid" (click)="save()">
+  -->
+</form>

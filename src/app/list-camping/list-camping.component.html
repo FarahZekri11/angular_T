@@ -1,0 +1,32 @@
+<h2 class="title">Liste des campings</h2>
+
+<div *ngIf="loading">Chargement...</div>
+<div *ngIf="error" class="error">{{ error }}</div>
+
+<div class="table-container" *ngIf="!loading && campings.length">
+  <table class="styled-table">
+    <thead>
+      <tr>
+        <th>Description</th>
+        <th>Nombre de places</th>
+        <th>Date début</th>
+        <th>Date fin</th>
+        <th>État</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let g of campings">
+        <td>{{ g.description }}</td>
+        <td>{{ g.nbPlace }}</td>
+        <td>{{ g.dateDebut | date: 'yyyy-MM-dd' }}</td>
+        <td>{{ g.dateFin | date: 'yyyy-MM-dd' }}</td>
+        <td>{{ g.etat ? 'Actif' : 'Inactif' }}</td>
+        <td>
+          <button (click)="deleteCamping(g.id)">Supprimer</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+

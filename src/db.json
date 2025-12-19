@@ -1,0 +1,28 @@
+{
+  "campings": [
+    {
+      "id": 1,
+      "description": "tunis ",
+      "nbPlace": 20,
+      "dateDebut": "19/12/2025",
+      "dateFin": "22/12/2025",
+      "etat": true
+    },
+    {
+      "id": 0,
+      "description": "hhhhhhhhhhhhhhh",
+      "nbPlace": 10,
+      "dateDebut": "2025-12-18T00:00:00.000Z",
+      "dateFin": "2025-12-18T00:00:00.000Z",
+      "etat": true
+    },
+    {
+      "id": 0,
+      "description": "jkkkkkkkkkkk",
+      "nbPlace": 1222,
+      "dateDebut": "2025-12-18T00:00:00.000Z",
+      "dateFin": "2025-12-31T00:00:00.000Z",
+      "etat": true
+    }
+  ]
+}
